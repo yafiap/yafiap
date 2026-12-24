@@ -1,5 +1,6 @@
+<!-- Banner sky: John Constable, Cloud Study (Google Art Project), public domain, via Wikimedia Commons -->
 <p>
-  <a href="https://yafiap.vercel.app/"><img src="assets/banner.svg" width="100%" alt="Icarus reaching for the light with his wings spread, drawn in ASCII characters"></a>
+  <a href="https://yafiap.vercel.app/"><img src="assets/banner.svg" width="100%" alt="Icarus reaching for the light with his wings spread, drawn in ASCII characters against a cloudy sky that fades to dark"></a>
 </p>
 
 <h1 align="center">Hi 👋, I'm Yafi</h1>
