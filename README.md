@@ -1,6 +1,5 @@
-<!-- Banner: Jacob Peter Gowy, The Fall of Icarus (Museo del Prado), public domain, via Wikimedia Commons -->
 <p>
-  <a href="https://yafiap.vercel.app/"><img src="assets/banner.webp" width="100%" alt="Icarus falling beside the winged Daedalus, drawn in black and white dots. After Jacob Peter Gowy, The Fall of Icarus."></a>
+  <a href="https://yafiap.vercel.app/"><img src="assets/banner.svg" width="100%" alt="Icarus reaching for the light with his wings spread, drawn in ASCII characters"></a>
 </p>
 
 <h1 align="center">Hi 👋, I'm Yafi</h1>
