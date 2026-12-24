@@ -9,8 +9,6 @@
 
 <h2 align="center">🚀 About Me</h2>
 
-<img src="assets/circuit.png" align="right" width="36%" alt="A breadboard circuit drawn in black and white dots">
-
 I'm **Yafi Alifudin Pranaja**, an Informatics student at Telkom University in Bandung, Indonesia.
 
 I write **Spring Boot** backends and then sweat the pixels on top of them. When a project needs hardware, I write the **ESP32** firmware and design the case in **Fusion 360** too.
@@ -18,8 +16,6 @@ I write **Spring Boot** backends and then sweat the pixels on top of them. When 
 My favorite part is where a clean API meets an interface that just feels obvious.
 
 You can try some of my work in the browser: [spin the Stream Deck in 3D](https://yafiap.vercel.app/#streamdeck), or [type commands in the shell](https://yafiap.vercel.app/#shell).
-
-<br clear="both">
 
 <h2 align="center">🤝 Connect</h2>
 
