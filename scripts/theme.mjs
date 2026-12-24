@@ -1,4 +1,4 @@
-export const C = { bg: "#0d1117", line: "#30363d", fg: "#f0f6fc", muted: "#8b949e", accent: "#58a6ff" };
+export const C = { bg: "#0d1117", line: "#30363d", fg: "#f0f6fc", muted: "#8b949e", accent: "#e8a93f" };
 
 // README images can't load web fonts, so inline one. Google returns only the glyphs we ask for.
 export async function fontFace(name, family, weight, text) {
