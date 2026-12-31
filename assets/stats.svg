@@ -8,7 +8,7 @@ text{font:600 19px S,system-ui,sans-serif;fill:#8b949e;text-anchor:middle}
 <path d="M253 45v130M507 45v130" stroke="#30363d" stroke-width="2"/>
 <text class="n" x="127" y="112">574</text><text x="127" y="148">Contributions</text>
 <circle cx="380" cy="86" r="58" fill="none" stroke="#30363d" stroke-width="7"/>
-<circle cx="380" cy="86" r="58" fill="none" stroke="#e8a93f" stroke-width="7" stroke-linecap="round" stroke-dasharray="41.6 364.4" transform="rotate(-90 380 86)"/>
+<circle cx="380" cy="86" r="58" fill="none" stroke="#e8a93f" stroke-width="7" stroke-linecap="round" stroke-dasharray="41.5 364.4" transform="rotate(-90 380 86)"/>
 <text class="n" x="380" y="103">42</text><text x="380" y="186">Active days</text>
 <text class="n" x="633" y="112">6</text><text x="633" y="148">Longest streak</text>
 </svg>
